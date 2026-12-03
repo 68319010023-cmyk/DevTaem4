@@ -1,0 +1,101 @@
+/* ตั้งค่าพื้นฐานของหน้าติดต่อเรา */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f1f5f9;
+    color: #334155;
+    line-height: 1.7;
+}
+
+/* แถบเมนูด้านบน */
+nav {
+    background-color: #0f172a;
+    padding: 16px 40px;
+    color: #475569;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: #f8fafc;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0 12px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+nav a:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* ซ่อนเส้นคั่น <hr> เดิม */
+hr {
+    display: none;
+}
+
+/* หัวข้อหลัก <h1> */
+h1 {
+    max-width: 820px;
+    margin: 40px auto 15px auto;
+    padding: 0 20px 12px 20px;
+    color: #1e3a8a;
+    font-size: 28px;
+    border-bottom: 3px solid #3b82f6;
+}
+
+/* ย่อหน้าข้อความ <p> */
+p {
+    max-width: 820px;
+    margin: 15px auto;
+    padding: 0 20px;
+    font-size: 16px;
+}
+
+/* กล่องข้อมูลติดต่อ <ul> (แต่งเป็นนามบัตรโปรไฟล์ลูกทีม) */
+ul {
+    max-width: 820px;
+    margin: 25px auto;
+    padding: 25px 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border-top: 5px solid #2563eb;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.08);
+    list-style: none;
+}
+
+ul li {
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 16px;
+}
+
+ul li:last-child {
+    border-bottom: none;
+}
+
+ul li b {
+    color: #1e3a8a;
+    display: inline-block;
+    min-width: 190px;
+}
+
+/* ลิงก์กลับหน้าแรกด้านล่าง (แต่งเป็นปุ่มกด) */
+p a {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 6px 16px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.25s ease;
+}
+
+p a:hover {
+    background-color: #1d4ed8;
+}
